@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Gym - برنامج Push Pull Leg</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Elite Gym - برنامج Push Pull Leg: تمارين، جدول، نظام تغذية، وتتبع التمرين.">
+    <link rel="icon" href="favicon.ico">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">💪 ELITE GYM</div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li class="nav-item"><a href="#ppl" class="nav-link">البرنامج</a></li>
+                <li class="nav-item"><a href="#schedule" class="nav-link">الجدول</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">تواصل</a></li>
+            </ul>
+            <div class="actions-right" style="display:flex;align-items:center;gap:12px;">
+                <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="تبديل الثيم">🌗</button>
+                <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Elite Gym</h1>
+            <p class="hero-subtitle">برنامج تمرين متقدم - Push Pull Leg</p>
+            <p class="hero-description">حقق أهدافك في تطوير عضلاتك مع أفضل برنامج تمرين علمي</p>
+            <button class="cta-button" onclick="scrollToSection('ppl')">ابدأ الآن</button>
+        </div>
+        <div class="hero-background">
+            <div class="glow-circle circle-1"></div>
+            <div class="glow-circle circle-2"></div>
+            <div class="glow-circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- PPL Program Section -->
+    <section id="ppl" class="ppl-section">
+        <div class="section-header">
+            <h2>برنامج <span class="highlight">Push Pull Leg</span></h2>
+            <p>برنامج متقدم للاعبين الجادين</p>
+        </div>
+
+        <div class="ppl-container">
+            <!-- Push Day -->
+            <div class="day-card push-day" data-day="push">
+                <div class="day-header">
+                    <i class="fas fa-arrow-up"></i>
+                    <h3>Push Day</h3>
+                    <p class="day-description">يوم الدفع (الصدر - الأكتاف - التراي)</p>
+                    <p class="rest-time">⏱️ راحة: 60–90 ثانية</p>
+                </div>
+                <ul class="exercises-list">
+                    <li class="exercise">
+                        <span class="exercise-name">Bench Press</span>
+                        <span class="exercise-details">4 sets x 8-10 reps - الصدر</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Incline Dumbbell Press</span>
+                        <span class="exercise-details">3 sets x 10 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Shoulder Press</span>
+                        <span class="exercise-details">3 sets x 10 reps - الأكتاف</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Lateral Raises</span>
+                        <span class="exercise-details">3 sets x 12-15 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Triceps Pushdown</span>
+                        <span class="exercise-details">3 sets x 12 reps - التراي</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pull Day -->
+            <div class="day-card pull-day" data-day="pull">
+                <div class="day-header">
+                    <i class="fas fa-arrow-down"></i>
+                    <h3>Pull Day</h3>
+                    <p class="day-description">يوم السحب (الظهر - البايسبس)</p>
+                    <p class="rest-time">⏱️ راحة: 60–90 ثانية</p>
+                </div>
+                <ul class="exercises-list">
+                    <li class="exercise">
+                        <span class="exercise-name">Lat Pulldown</span>
+                        <span class="exercise-details">4 sets x 10 reps - الظهر</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Seated Cable Row</span>
+                        <span class="exercise-details">3 sets x 10 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Barbell Row</span>
+                        <span class="exercise-details">3 sets x 8 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Dumbbell Curl</span>
+                        <span class="exercise-details">3 sets x 12 reps - البايسبس</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Hammer Curl</span>
+                        <span class="exercise-details">3 sets x 12 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Leg Day -->
+            <div class="day-card leg-day" data-day="leg">
+                <div class="day-header">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Leg Day</h3>
+                    <p class="day-description">يوم الأرجل (رجل كاملة)</p>
+                    <p class="rest-time">⏱️ راحة: 60–90 ثانية</p>
+                </div>
+                <ul class="exercises-list">
+                    <li class="exercise">
+                        <span class="exercise-name">Squat</span>
+                        <span class="exercise-details">4 sets x 8-10 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Leg Press</span>
+                        <span class="exercise-details">3 sets x 10 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Leg Curl</span>
+                        <span class="exercise-details">3 sets x 12 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Leg Extension</span>
+                        <span class="exercise-details">3 sets x 12 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                    <li class="exercise">
+                        <span class="exercise-name">Calf Raises</span>
+                        <span class="exercise-details">4 sets x 15 reps</span>
+                        <button class="video-btn" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ" aria-label="شاهد التمرين"><i class="fas fa-play"></i></button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Schedule -->
+    <section id="schedule" class="schedule-section">
+        <div class="section-header">
+            <h2>الجدول الأسبوعي <span class="highlight">Weekly Schedule</span></h2>
+            <p>تنظيم مثالي لأقصى استفادة</p>
+        </div>
+
+        <div class="schedule-grid">
+            <div class="schedule-day day-1">
+                <div class="day-name">السبت</div>
+                <div class="day-type">💪 Push</div>
+                <div class="day-sub">يوم الدفع</div>
+            </div>
+            <div class="schedule-day day-2">
+                <div class="day-name">الأحد</div>
+                <div class="day-type">🔙 Pull</div>
+                <div class="day-sub">يوم السحب</div>
+            </div>
+            <div class="schedule-day day-3">
+                <div class="day-name">الاثنين</div>
+                <div class="day-type">🦵 Legs</div>
+                <div class="day-sub">يوم الأرجل</div>
+            </div>
+            <div class="schedule-day rest-day">
+                <div class="day-name">الثلاثاء</div>
+                <div class="day-type">😴 Rest</div>
+                <div class="day-sub">راحة</div>
+            </div>
+            <div class="schedule-day day-1">
+                <div class="day-name">الأربعاء</div>
+                <div class="day-type">💪 Push</div>
+                <div class="day-sub">يوم الدفع</div>
+            </div>
+            <div class="schedule-day day-2">
+                <div class="day-name">الخميس</div>
+                <div class="day-type">🔙 Pull</div>
+                <div class="day-sub">يوم السحب</div>
+            </div>
+            <div class="schedule-day day-3">
+                <div class="day-name">الجمعة</div>
+                <div class="day-type">🦵 Legs</div>
+                <div class="day-sub">يوم الأرجل</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section class="nutrition-section">
+        <div class="section-header">
+            <h2>نظام التغذية <span class="highlight">Nutrition Plan</span></h2>
+            <p>للتنشيف وخسارة الوزن - وزنك 80kg، طولك 160cm، هدفك الخسارة 🎯</p>
+        </div>
+
+        <div class="nutrition-container">
+            <!-- Breakfast -->
+            <div class="meal-card breakfast">
+                <div class="meal-header">
+                    <i class="fas fa-sun"></i>
+                    <h3>الفطار</h3>
+                </div>
+                <ul class="meal-items">
+                    <li><strong>بيضتين</strong> - بروتين عالي</li>
+                    <li><strong>رغيف سن</strong> - كربوهيدرات معقدة</li>
+                    <li><strong>خيار/طماطم</strong> - فيتامينات وألياف</li>
+                </ul>
+                <div class="meal-calories">السعرات: ~350 cal</div>
+            </div>
+
+            <!-- Lunch -->
+            <div class="meal-card lunch">
+                <div class="meal-header">
+                    <i class="fas fa-cloud"></i>
+                    <h3>الغداء</h3>
+                </div>
+                <ul class="meal-items">
+                    <li><strong>صدر فراخ أو تونة</strong> - بروتين نقي</li>
+                    <li><strong>رز قليل أو بطاطس مسلوقة</strong> - كربوهيدرات</li>
+                    <li><strong>سلطة خضراء</strong> - ألياف وتشبع</li>
+                </ul>
+                <div class="meal-calories">السعرات: ~450 cal</div>
+            </div>
+
+            <!-- Dinner -->
+            <div class="meal-card dinner">
+                <div class="meal-header">
+                    <i class="fas fa-moon"></i>
+                    <h3>العشاء</h3>
+                </div>
+                <ul class="meal-items">
+                    <li><strong>زبادي (قليل الدسم)</strong> - بروتين سريع</li>
+                    <li><strong>فاكهة</strong> - فيتامينات و طاقة</li>
+                </ul>
+                <div class="meal-calories">السعرات: ~200 cal</div>
+            </div>
+        </div>
+
+        <!-- Important Rules -->
+        <div class="nutrition-rules">
+            <h3>⚠️ قواعد مهمة جداً</h3>
+            <div class="rules-grid">
+                <div class="rule-item forbidden">
+                    <i class="fas fa-ban"></i>
+                    <h4>ابعد عن ❌</h4>
+                    <ul>
+                        <li>المشروبات الغازية</li>
+                        <li>الحلويات والسكريات</li>
+                        <li>المقليات والزيوت</li>
+                        <li>الوجبات السريعة</li>
+                    </ul>
+                </div>
+                <div class="rule-item hydration">
+                    <i class="fas fa-droplet"></i>
+                    <h4>الماء 💧</h4>
+                    <ul>
+                        <li>اشرب 2–3 لتر يومياً</li>
+                        <li>قبل التمرين بـ 30 دقيقة</li>
+                        <li>أثناء التمرين</li>
+                        <li>بعد التمرين مباشرة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips-section">
+        <div class="section-header">
+            <h2>نصائح ذهبية <span class="highlight">Pro Tips</span></h2>
+        </div>
+
+        <div class="tips-grid">
+            <div class="tip-card">
+                <div class="tip-icon">🏋️</div>
+                <h3>التقنية الصحيحة</h3>
+                <p>متشيلش تقيل! ركز على الحركة الصح وتحس بالعضلة أكثر من الوزن</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">⏱️</div>
+                <h3>الإحماء</h3>
+                <p>اعمل إحماء 5–10 دقايق خفيفة قبل التمرين لتجنب الإصابات</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">😴</div>
+                <h3>النوم الكافي</h3>
+                <p>نام 7–8 ساعات يومياً - هذا وقت بناء وإصلاح العضلات</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">📈</div>
+                <h3>التطور التدريجي</h3>
+                <p>زود الأوزان تدريجياً كل أسبوع - ده مفتاح النتيجة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Logger, Timer & Progress -->
+    <section id="logger" class="logger-section">
+        <div class="section-header">
+            <h2>سجل التمرين <span class="highlight">Workout Logger</span></h2>
+            <p>سجل مجموعاتك، عداتك، والأوزان بسرعة</p>
+        </div>
+
+        <div class="logger-container">
+            <form id="loggerForm" class="logger-form" aria-label="Workout logger form">
+                <div class="form-row">
+                    <label for="exerciseName">التمرين</label>
+                    <input id="exerciseName" name="exerciseName" type="text" placeholder="مثال: Bench Press" required>
+                </div>
+                <div class="form-row">
+                    <label for="sets">مجموعات</label>
+                    <input id="sets" name="sets" type="number" min="1" value="3" required>
+                </div>
+                <div class="form-row">
+                    <label for="reps">عدات</label>
+                    <input id="reps" name="reps" type="text" placeholder="مثال: 8-10" required>
+                </div>
+                <div class="form-row">
+                    <label for="weight">وزن (kg)</label>
+                    <input id="weight" name="weight" type="number" min="0" placeholder="مثال: 60">
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="cta-button">سجل التمرين</button>
+                    <button type="button" id="exportCsv" class="cta-button">تصدير CSV</button>
+                </div>
+            </form>
+
+            <div class="logger-sidebar">
+                <div class="profile-card">
+                    <h4>الملف الشخصي</h4>
+                    <input id="profileName" placeholder="اسمك" />
+                    <div class="auth-block">
+                        <input id="authEmail" type="email" placeholder="البريد الإلكتروني" />
+                        <input id="authPassword" type="password" placeholder="كلمة المرور" />
+                        <div style="display:flex;gap:8px;justify-content:center;margin-top:8px;">
+                            <button id="registerFirebase" class="cta-button">سجل</button>
+                            <button id="loginFirebase" class="cta-button">دخول</button>
+                            <button id="signOutFirebase" class="cta-button">خروج</button>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:8px;justify-content:center;margin-top:8px;">
+                        <button id="saveProfile" class="cta-button">حفظ</button>
+                        <button id="connectFirebase" class="cta-button">ربط Firebase</button>
+                    </div>
+                    <div id="firestoreWorkouts" class="firestore-workouts" aria-live="polite"></div>
+                </div>
+
+                <div class="rest-timer" id="restTimer">
+                    <h4>تايمر الراحة</h4>
+                    <div id="timerDisplay">00:00</div>
+                    <div class="timer-controls">
+                        <button id="startTimer" class="cta-button">ابدأ</button>
+                        <button id="stopTimer" class="cta-button">إيقاف</button>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <h4>تقدمك</h4>
+                    <canvas id="progressChart" width="300" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Elite Gym</h3>
+                <p>منصتك لبناء جسم قوي وصحي</p>
+            </div>
+            <div class="footer-section">
+                <h3>الروابط</h3>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#ppl">البرنامج</a></li>
+                    <li><a href="#schedule">الجدول</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>تابعنا</h3>
+                <ul>
+                    <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <h3>تواصل معنا</h3>
+            <form id="contactForm" class="contact-form" aria-label="Contact form">
+                <input id="contactName" name="name" type="text" placeholder="الاسم" required>
+                <input id="contactEmail" name="email" type="email" placeholder="البريد الإلكتروني" required>
+                <textarea id="contactMessage" name="message" placeholder="رسالتك" required></textarea>
+                <div class="contact-actions">
+                    <button type="submit" class="cta-button">أرسل</button>
+                </div>
+                <small class="form-note">هذا النموذج يرسل عبر Formspree إذا قمت باستبدال الـ action في `joo.js`</small>
+            </form>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Elite Gym - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <!-- Video modal added for exercise demos -->
+    <div id="videoModal" class="video-modal" aria-hidden="true">
+        <div class="video-modal-content">
+            <button id="closeVideo" class="modal-close" aria-label="إغلاق الفيديو">&times;</button>
+            <div class="video-wrap">
+                <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="joo.js"></script>
+</body>
+</html>
